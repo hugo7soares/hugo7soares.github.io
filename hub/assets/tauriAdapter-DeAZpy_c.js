@@ -1,0 +1,1 @@
+import{invoke as e}from"./core-CkPOR_gx.js";function t(){return{select:(t,n=[])=>e(`db_select`,{sql:t,params:n}),run:(t,n=[])=>e(`db_run`,{sql:t,params:n}),batch:t=>e(`db_batch`,{statements:t.map(e=>({sql:e.sql,params:e.params??[]}))}),exec:t=>e(`db_exec`,{script:t})}}export{t as createTauriAdapter};
