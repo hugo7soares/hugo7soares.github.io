@@ -1,7 +1,7 @@
 // Consultor Hub — service worker: a app abre sem internet.
 // Só guarda os ficheiros da própria app (HTML, JS, CSS, ícones, WASM). Nunca dados de clientes
 // (esses ficam no IndexedDB do aparelho) nem pedidos a outros sites (IA, Google).
-const CACHE = 'consultor-hub-v1';
+const CACHE = 'consultor-hub-v2';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 
 self.addEventListener('install', (e) => {
