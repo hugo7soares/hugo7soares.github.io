@@ -2,27 +2,68 @@
 <html lang="pt-PT">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#B40101" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121315" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="logo.svg"><link rel="apple-touch-icon" href="hub/icons/apple-touch-icon.png"><link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.getItem('tema');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>
 <title>Consultor Hub</title>
-<link rel="icon" href="logo.svg"><link rel="stylesheet" href="style.css">
+<meta name="description" content="Aplicação para consultores imobiliários: contactos, angariações, prospeção, agenda, negócios e finanças, no computador e no telemóvel. Os dados ficam nos seus aparelhos.">
+<meta property="og:type" content="website"><meta property="og:title" content="Consultor Hub">
+<meta property="og:description" content="Aplicação para consultores imobiliários: contactos, angariações, prospeção, agenda, negócios e finanças, no computador e no telemóvel. Os dados ficam nos seus aparelhos.">
+<meta property="og:url" content="https://hugo7soares.github.io/">
+<meta property="og:image" content="https://hugo7soares.github.io/hub/icons/icon-512.png">
+<meta property="og:locale" content="pt_PT">
 </head>
-<body><main>
-<header><img src="logo.svg" alt=""><a href="./">Consultor Hub</a></header>
-<h1>A atividade de um consultor imobiliário, organizada no próprio computador.</h1>
-<p class="lead">O Consultor Hub é uma aplicação de computador (Windows) para gerir contactos, angariações, prospeção, agenda, negócios e finanças de um consultor imobiliário.</p>
-
-<h2>Os dados ficam consigo</h2>
-<p>Toda a informação é guardada numa base de dados cifrada no computador do utilizador. Não existe servidor do Consultor Hub, conta online nem telemetria.</p>
-
-<h2>Ligação ao Google Calendar (opcional)</h2>
-<p>Se o utilizador a ativar, a aplicação cria no Google Calendar um calendário próprio chamado “Consultor Hub” e mantém lá uma cópia dos eventos da agenda, nos dois sentidos. A aplicação só tem acesso aos calendários que ela própria criou; não lê nem altera os restantes calendários do utilizador. A ligação pode ser desfeita a qualquer momento em Definições → Conectores.</p>
-
-<h2>Contacto</h2>
-<p>Hugo Moutinho Soares — <a href="mailto:hugomoutinhosoares@gmail.com">hugomoutinhosoares@gmail.com</a></p>
-
-<div class="en" lang="en">
-<p><strong>In English.</strong> Consultor Hub is a Windows desktop app for real estate agents to manage contacts, listings, prospecting, calendar, deals and finances. All data is stored in an encrypted database on the user's own computer; there is no Consultor Hub server. The optional Google Calendar integration creates a dedicated “Consultor Hub” calendar and keeps the app's events in sync with it, using only the <code>calendar.app.created</code> scope (access limited to calendars the app created).</p>
+<body>
+<header class="top"><div class="top-in">
+<a class="brand" href="./"><img src="logo.svg" alt=""><span>Consultor Hub</span></a>
+<nav aria-label="Páginas"><a href="privacidade.html">Privacidade</a><a href="termos.html">Termos</a></nav>
+<button class="theme" type="button" aria-label="Mudar tema"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg></button>
+</div></header>
+<main>
+<div class="hero">
+<h1>A atividade de um consultor imobiliário, organizada num só lugar.</h1>
+<p class="lead">Contactos, angariações, prospeção, agenda, negócios e finanças, no computador e no telemóvel. Os dados ficam nos seus aparelhos.</p>
+<div class="actions">
+<a class="btn btn-primary" href="hub/">Abrir o Consultor Hub</a>
+<a class="btn btn-secondary" href="#instalar">Como instalar</a>
+</div>
 </div>
 
-<footer><a href="privacidade.html">Política de privacidade</a><a href="termos.html">Termos de utilização</a></footer>
-</main></body>
+<figure class="shot">
+<img class="light" src="app-light.webp" width="2040" height="1275" alt="Ecrã Home do Consultor Hub com dados fictícios: a tarefa principal do dia, a lista do que fazer hoje e a agenda.">
+<img class="dark" src="app-dark.webp" width="2040" height="1275" alt="O mesmo ecrã Home no tema escuro." loading="lazy">
+</figure>
+<p class="caption">O ecrã Home, com dados fictícios de demonstração.</p>
+
+<section>
+<div class="cols">
+<div><h3>Os dados ficam consigo</h3><p>No computador, numa base de dados cifrada com a sua palavra-passe. No telemóvel, no próprio browser. Não há telemetria.</p></div>
+<div><h3>No computador e no telemóvel</h3><p>Aplicação para Windows e versão web que se instala no ecrã do telemóvel. A sincronização entre aparelhos é opcional e vai cifrada: só quem tem a palavra-passe a consegue ler.</p></div>
+<div><h3>Google Calendar, se quiser</h3><p>A aplicação cria um calendário próprio, “Consultor Hub”, e mantém-no sincronizado com a agenda. Não lê nem altera os outros calendários.</p></div>
+</div>
+</section>
+
+<section id="instalar">
+<h2>Como instalar</h2>
+<p class="intro">Pode começar pelo browser e instalar no computador mais tarde. Os dados de um aparelho passam para o outro pela sincronização.</p>
+<div class="cols two">
+<div><h3>Telemóvel e browser</h3><p>Abra o <a href="hub/">Consultor Hub</a> no Chrome (Android) ou no Safari (iPhone) e escolha “Adicionar ao ecrã principal”. Funciona sem rede depois da primeira abertura.</p></div>
+<div><h3>Computador (Windows)</h3><p>O instalador é enviado a pedido. Escreva para <a href="mailto:hugomoutinhosoares@gmail.com">hugomoutinhosoares@gmail.com</a>.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Contacto</h2>
+<p>Hugo Moutinho Soares, consultor imobiliário na KW Happy · <a href="mailto:hugomoutinhosoares@gmail.com">hugomoutinhosoares@gmail.com</a></p>
+</section>
+
+<details class="en" lang="en"><summary>In English</summary>
+<p>Consultor Hub is an app for real estate agents to manage contacts, listings, prospecting, calendar, deals and finances. It runs as a Windows desktop app and as an installable web app. Data is stored on the user's own devices (an encrypted database on the computer, browser storage on the phone); optional sync between devices is end-to-end encrypted with a password only the user knows. The optional Google Calendar integration creates a dedicated “Consultor Hub” calendar and keeps the app's events in sync with it, using only the <code>calendar.app.created</code> scope (access limited to calendars the app created).</p>
+</details>
+</main>
+
+<footer><span>© 2026 Hugo Moutinho Soares · KW Happy</span><a href="./">Início</a><a href="privacidade.html">Política de privacidade</a><a href="termos.html">Termos de utilização</a></footer>
+<script src="tema.js"></script>
+</body>
 </html>
